@@ -1,0 +1,35 @@
+[
+  {
+    "id": "D001",
+    "name": "AutoParts Pro",
+    "email": "contact@autopartspro.com",
+    "phone": "+91-9876543210",
+    "address": "123 Industrial Area, Mumbai, MH 400001",
+    "rating": 4.8,
+    "totalOrders": 2847,
+    "businessType": "Retailer",
+    "specialties": ["Engine Parts", "Brakes", "Electrical"]
+  },
+  {
+    "id": "D002",
+    "name": "SpeedyParts",
+    "email": "info@speedyparts.com",
+    "phone": "+91-9876543211",
+    "address": "456 Auto Street, Delhi, DL 110001",
+    "rating": 4.6,
+    "totalOrders": 1923,
+    "businessType": "Distributor",
+    "specialties": ["Brakes", "Suspension", "Lighting"]
+  },
+  {
+    "id": "D003",
+    "name": "CarCare Hub",
+    "email": "sales@carcarehub.com",
+    "phone": "+91-9876543212",
+    "address": "789 Service Road, Bangalore, KA 560001",
+    "rating": 4.9,
+    "totalOrders": 3156,
+    "businessType": "Retailer",
+    "specialties": ["All Categories"]
+  }
+]

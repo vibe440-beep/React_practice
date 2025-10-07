@@ -1,0 +1,44 @@
+[
+  {
+    "tradeId": "T001",
+    "buyer": "AutoParts Pro",
+    "buyerId": "D001",
+    "seller": "CarCare Hub",
+    "sellerId": "D003",
+    "items": [
+      { "partId": "P001", "partName": "Premium Brake Pad Set - Honda City", "requested": 40, "confirmed": 40, "unitPrice": 3100 }
+    ],
+    "status": "Confirmed",
+    "totalAmount": 124000,
+    "createdAt": "2024-01-15T10:30:00Z",
+    "updatedAt": "2024-01-15T14:20:00Z"
+  },
+  {
+    "tradeId": "T002",
+    "buyer": "SpeedyParts",
+    "buyerId": "D002",
+    "seller": "AutoParts Pro",
+    "sellerId": "D001",
+    "items": [
+      { "partId": "P002", "partName": "Air Filter - Maruti Swift", "requested": 100, "confirmed": 80, "unitPrice": 800 }
+    ],
+    "status": "Negotiation",
+    "totalAmount": 64000,
+    "createdAt": "2024-01-16T09:15:00Z",
+    "updatedAt": "2024-01-16T11:45:00Z"
+  },
+  {
+    "tradeId": "T003",
+    "buyer": "FilterMax",
+    "buyerId": "D005",
+    "seller": "AutoParts Pro",
+    "sellerId": "D001",
+    "items": [
+      { "partId": "P003", "partName": "Headlight Assembly - Hyundai i20", "requested": 15, "confirmed": 15, "unitPrice": 8800 }
+    ],
+    "status": "Pending",
+    "totalAmount": 132000,
+    "createdAt": "2024-01-17T16:00:00Z",
+    "updatedAt": "2024-01-17T16:00:00Z"
+  }
+]

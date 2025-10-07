@@ -1,0 +1,73 @@
+[
+  {
+    "id": 1,
+    "name": "Premium Brake Pad Set - Honda City",
+    "category": "Brakes",
+    "compatibleCars": ["Honda City 2019", "Honda City 2020", "Honda City 2021"],
+    "image": "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "description": "High-performance ceramic brake pads designed for Honda City. Superior stopping power and reduced noise.",
+    "partId": "P001",
+    "dealers": [
+      { "seller": "AutoParts Pro", "sellerId": "D001", "price": 3100, "delivery": "2 days", "rating": 4.8 },
+      { "seller": "SpeedyParts", "sellerId": "D002", "price": 3200, "delivery": "1 day", "rating": 4.6 },
+      { "seller": "CarCare Hub", "sellerId": "D003", "price": 3300, "delivery": "3 days", "rating": 4.9 },
+      { "seller": "MotorMart", "sellerId": "D004", "price": 3050, "delivery": "2 days", "rating": 4.7 }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Air Filter - Maruti Swift",
+    "category": "Engine",
+    "compatibleCars": ["Maruti Swift 2018", "Maruti Swift 2019", "Maruti Swift 2020"],
+    "image": "https://images.pexels.com/photos/3806249/pexels-photo-3806249.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "description": "OEM quality air filter for Maruti Swift. Improves engine performance and fuel efficiency.",
+    "partId": "P002",
+    "dealers": [
+      { "seller": "FilterMax", "sellerId": "D005", "price": 750, "delivery": "1 day", "rating": 4.5 },
+      { "seller": "AutoParts Pro", "sellerId": "D001", "price": 800, "delivery": "2 days", "rating": 4.8 },
+      { "seller": "Swift Solutions", "sellerId": "D006", "price": 780, "delivery": "2 days", "rating": 4.3 }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Headlight Assembly - Hyundai i20",
+    "category": "Lighting",
+    "compatibleCars": ["Hyundai i20 2020", "Hyundai i20 2021", "Hyundai i20 2022"],
+    "image": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "description": "Complete LED headlight assembly with daytime running lights. Direct OEM replacement.",
+    "partId": "P003",
+    "dealers": [
+      { "seller": "LightTech", "sellerId": "D007", "price": 8500, "delivery": "3 days", "rating": 4.9 },
+      { "seller": "AutoParts Pro", "sellerId": "D001", "price": 8800, "delivery": "2 days", "rating": 4.8 },
+      { "seller": "CarCare Hub", "sellerId": "D003", "price": 8300, "delivery": "4 days", "rating": 4.9 }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Shock Absorber - Tata Nexon",
+    "category": "Suspension",
+    "compatibleCars": ["Tata Nexon 2019", "Tata Nexon 2020", "Tata Nexon 2021"],
+    "image": "https://images.pexels.com/photos/3806986/pexels-photo-3806986.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "description": "Gas-filled shock absorber for superior ride comfort and handling. Heavy-duty construction.",
+    "partId": "P004",
+    "dealers": [
+      { "seller": "SuspensionPro", "sellerId": "D008", "price": 4200, "delivery": "2 days", "rating": 4.6 },
+      { "seller": "AutoParts Pro", "sellerId": "D001", "price": 4400, "delivery": "1 day", "rating": 4.8 },
+      { "seller": "RideComfort", "sellerId": "D009", "price": 4100, "delivery": "3 days", "rating": 4.4 }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Battery - Mahindra XUV300",
+    "category": "Electrical",
+    "compatibleCars": ["Mahindra XUV300 2019", "Mahindra XUV300 2020", "Mahindra XUV300 2021"],
+    "image": "https://images.pexels.com/photos/3807276/pexels-photo-3807276.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "description": "High-capacity maintenance-free battery. 3-year warranty with excellent cold cranking amps.",
+    "partId": "P005",
+    "dealers": [
+      { "seller": "PowerCell", "sellerId": "D010", "price": 6500, "delivery": "1 day", "rating": 4.7 },
+      { "seller": "AutoParts Pro", "sellerId": "D001", "price": 6800, "delivery": "2 days", "rating": 4.8 },
+      { "seller": "ElectroMax", "sellerId": "D011", "price": 6300, "delivery": "2 days", "rating": 4.5 }
+    ]
+  }
+]

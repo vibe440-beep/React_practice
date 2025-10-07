@@ -1,0 +1,13 @@
+[
+  { "partId": "P001", "dealerId": "D001", "quantity": 150, "tat": 2, "price": 3100 },
+  { "partId": "P001", "dealerId": "D002", "quantity": 80, "tat": 1, "price": 3200 },
+  { "partId": "P001", "dealerId": "D003", "quantity": 200, "tat": 3, "price": 3300 },
+  { "partId": "P002", "dealerId": "D001", "quantity": 300, "tat": 2, "price": 800 },
+  { "partId": "P002", "dealerId": "D005", "quantity": 120, "tat": 1, "price": 750 },
+  { "partId": "P003", "dealerId": "D007", "quantity": 45, "tat": 3, "price": 8500 },
+  { "partId": "P003", "dealerId": "D001", "quantity": 30, "tat": 2, "price": 8800 },
+  { "partId": "P004", "dealerId": "D008", "quantity": 90, "tat": 2, "price": 4200 },
+  { "partId": "P004", "dealerId": "D001", "quantity": 60, "tat": 1, "price": 4400 },
+  { "partId": "P005", "dealerId": "D010", "quantity": 75, "tat": 1, "price": 6500 },
+  { "partId": "P005", "dealerId": "D001", "quantity": 40, "tat": 2, "price": 6800 }
+]
